@@ -1,0 +1,196 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{needspace}
+\usepackage{hyperref}
+
+\definecolor{linkblue}{RGB}{0,70,135}
+\hypersetup{
+    colorlinks=true,
+    urlcolor=linkblue,
+    linkcolor=linkblue,
+    pdftitle={Bokai Lin -- Curriculum Vitae},
+    pdfauthor={Bokai Lin}
+}
+\urlstyle{same}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{2em}
+\setlist[itemize]{leftmargin=1.5em, topsep=3pt, itemsep=2pt, parsep=0pt}
+\raggedbottom
+
+\newcommand{\myname}{\underline{Bokai Lin}}
+\newcommand{\equalcontrib}{\textsuperscript{*}}
+\newcommand{\pubheading}[2]{%
+    \par\addvspace{8pt}\Needspace{7\baselineskip}%
+    {\bfseries #1}\par
+    \nopagebreak\hfill\textit{#2}\par\nopagebreak
+}
+
+\begin{document}
+\small
+
+\begin{center}
+    {\LARGE\bfseries Bokai Lin}\\[5pt]
+    Shanghai, China \quad
+    \href{mailto:19821172068@sjtu.edu.cn}{19821172068@sjtu.edu.cn}
+    \quad +86 198 2117 2068\\[2pt]
+    No.\ 800 Dongchuan Road, Shanghai
+\end{center}
+
+\section*{Education}
+\hrule
+\vspace{6pt}
+
+\textbf{Shanghai Jiao Tong University} \hfill Sept 2025 -- Present\\
+Ph.D. Candidate in Electronic and Information Engineering\\
+Department of Computer Science and Engineering
+\begin{itemize}
+    \item \textbf{Coursework:} Optimization Methods, Matrix Theory, Statistical Learning Theory and Methods.
+    \item \textbf{Research Interests:} Embodied AI, World Action Models, Vision-Language-Action Policies, Multimodal Learning, Efficient Large Language Models, and Recommender Systems.
+\end{itemize}
+
+\vspace{4pt}
+\textbf{Shanghai Jiao Tong University} \hfill Sept 2021 -- June 2025\\
+B.S., School of Physics and Astronomy
+\begin{itemize}
+    \item \textbf{GPA:} 3.9/4.3.
+    \item \textbf{Coursework:} Mathematical Analysis, Linear Algebra, Probability and Statistics, Methods of Mathematical Physics.
+\end{itemize}
+
+\section*{Publications}
+\hrule
+\vspace{6pt}
+{\footnotesize \equalcontrib\ Equal contribution.}
+
+% 1. 3DFlowWAM
+% arXiv:2606.31493 belongs to ChronoFlow-Policy, not 3DFlowWAM.
+% Add the verified 3DFlowWAM URL here when available.
+\pubheading{3DFlowWAM: Bridging Video and Action through 3D Flow}{Aug 2026}
+\textit{Under Review}\\
+\myname, Xinkai Wang, Hairuo Liu, Fucheng Zhang, Jialin Tian,
+Chenyi Wang, Xinyu Zhan, Yong-Lu Li, Cewu Lu, Lixin Yang
+\begin{itemize}
+    \item \textbf{Background:} Video-based world action models leave 3D geometry and motion implicit, making it difficult to connect predicted visual dynamics with precise robot actions.
+    \item \textbf{Methods:} Developed a unified model that jointly generates future RGB video, image-aligned 3D flow, and robot actions using a shared causal diffusion transformer. The 3D flow representation combines point maps with same-point 3D displacements. Offline geometric supervision supports training, while deployment retains joint 3D flow prediction using RGB observations.
+    \item \textbf{Empirical Results:} Achieved average task success rates of 78.8\% on dual-Piper ALOHA and 82.2\% on dual-Franka manipulation, improving over the training-data-matched DreamZero baseline by 21.3 and 22.2 percentage points. Additional action-chunk prediction latency was 1.82\%--4.66\% under matched H100 inference settings.
+\end{itemize}
+
+% 2. ChronoFlow-Policy
+\pubheading{\href{https://arxiv.org/abs/2606.31493}{ChronoFlow-Policy: Unifying Past-Current-Future Interaction Flow in Visuomotor Policy Learning}}{Mar 2026}
+\textit{ECCV 2026}\\
+\myname\equalcontrib, Yifu Xu\equalcontrib, Xinyu Zhan, Hongjie Fang,
+Jialin Tian, Fu-Cheng Zhang, Yong-Lu Li, Cewu Lu, Lixin Yang\\
+\href{https://arxiv.org/abs/2606.31493}{Paper}\quad
+\href{https://the-kamisato-sii.github.io/ChronoFlow-Policy-project-page/}{Project Page}
+\begin{itemize}
+    \item \textbf{Background:} Visuomotor policies often model historical context and future dynamics separately, limiting their ability to reason about interactions across time.
+    \item \textbf{Methods:} Introduced ChronoFlow, a representation of past, current, and future interactions using sparse 3D keypoints of objects and the gripper. A diffusion-based policy jointly learns interaction flow and action sequences through a co-training objective.
+    \item \textbf{Empirical Results:} Evaluated on 14 simulated tasks and five real-world manipulation tasks, outperforming strong diffusion-policy baselines and improving robustness in long-horizon and non-Markovian scenarios.
+\end{itemize}
+
+% 3. OneWM
+\pubheading{\href{https://arxiv.org/abs/2610.21095}{Can World and Action Modeling Benefit Each Other under Unified Causal Training?}}{Oct 2026}
+\textit{arXiv preprint}\\
+Yue Su\equalcontrib, \myname\equalcontrib, Xinkai Wang\equalcontrib,
+Chubin Zhang, Xiangnan Wu, Kuan Zhang, Weiyang Jin, Jiwen Yu,
+Yiming Li, Cewu Lu, Lixin Yang, Xihui Liu\\
+\href{https://arxiv.org/abs/2610.21095}{Paper}\quad
+\href{https://selen-suyue.github.io/OneWMNet/}{Project Page}
+\begin{itemize}
+    \item \textbf{Background:} World prediction and action generation are closely related, but their reciprocal benefits under a unified training framework remain insufficiently understood.
+    \item \textbf{Methods:} Introduced OneWM, a shared video-action architecture that treats actions as both conditioning inputs for world prediction and prediction targets for policy learning. Unified causal training mixes fully specified, partially specified, and noisy action sequences to learn both capabilities within one model.
+    \item \textbf{Empirical Results:} Experiments on LIBERO, LIBERO-Plus, RoboCasa365, and real robots demonstrate improvements in policy performance, generalization, and multi-view world prediction. Real-world success across three tasks increased from 48.9\% to 66.7\% in the matched comparison.
+\end{itemize}
+
+% 4. LIDEA
+\pubheading{\href{https://arxiv.org/abs/2604.10677}{LIDEA: Human-to-Robot Imitation Learning via Implicit Feature Distillation and Explicit Geometry Alignment}}{Mar 2026}
+\textit{IROS 2026}\\
+Yifu Xu\equalcontrib, \myname\equalcontrib, Xinyu Zhan, Hongjie Fang,
+Yong-Lu Li, Cewu Lu, Lixin Yang\\
+\href{https://arxiv.org/abs/2604.10677}{Paper}\quad
+\href{https://yifuxu1127.github.io/LIDEA/}{Project Page}
+\begin{itemize}
+    \item \textbf{Background:} Human videos offer abundant interaction data, but differences in appearance and geometry hinder transfer from human hands to robot grippers.
+    \item \textbf{Methods:} Developed a human-to-robot imitation learning framework combining two-stage implicit visual feature distillation with explicit 3D geometry alignment. The framework aligns human and robot representations while separating embodiment-specific geometry from task interactions.
+    \item \textbf{Empirical Results:} Replaced up to 80\% of robot demonstrations with human data and transferred previously unseen interaction patterns from human videos to improve out-of-distribution generalization.
+\end{itemize}
+
+% 5. Track4Action
+\pubheading{\href{https://arxiv.org/abs/2608.03727}{Track4Action: Distilling World-Centric 3D Tracker into Vision-Language-Action Policies}}{Aug 2026}
+\textit{arXiv preprint}\\
+Chenyi Wang\equalcontrib, Xinkai Wang\equalcontrib, \myname,
+Jialin Tian, Fucheng Zhang, Cewu Lu, Lixin Yang\\
+\href{https://arxiv.org/abs/2608.03727}{Paper}\quad
+\href{https://wing0night.github.io/track4action-project-page/}{Project Page}
+\begin{itemize}
+    \item \textbf{Background:} Action labels specify robot commands but do not explicitly describe the resulting changes in scene geometry, motion, and visibility.
+    \item \textbf{Methods:} Proposed Track4Action to distill action-aligned features from a frozen world-centric 3D tracker into a VLA policy. Learnable track queries align policy representations with tracker features and condition a flow-matching action head through a feature-wise gate. Deployment requires neither the tracker nor future video.
+    \item \textbf{Empirical Results:} Achieved 82.3\% zero-shot success on LIBERO-Plus, improving over the alignment-free variant by 7.6 percentage points. Reached 80.44\%/81.48\% on clean/randomized RoboTwin 2.0 and 67.5\% across four real-world bimanual tasks, a 25.0-point gain over the alignment-free variant.
+\end{itemize}
+
+% 6. STAR-CDR
+% Author list follows the published version listed on the coauthor's faculty page.
+\pubheading{\href{https://doi.org/10.1145/3805712.3809545}{Cross-Domain Interest Representation Learning for Scenario- and Task-Aware Recommendation}}{Nov 2025}
+\textit{SIGIR 2026}\\
+\myname, Naijun Gao, Yucen Gao, Heng Chang, Cheng Hu,
+Zhinan Zhang, Xiaofeng Gao\\
+\href{https://doi.org/10.1145/3805712.3809545}{Paper}\quad
+\href{https://github.com/Rescomk/STAR-CDR}{Code}
+\begin{itemize}
+    \item \textbf{Background:} Industrial recommenders underuse transferable interests across domains, scenarios, and tasks, while multimodal and ID-based representations remain poorly aligned.
+    \item \textbf{Methods:} Proposed STAR-CDR with a Cross-Domain Interest Extractor, Injector, and Multimodal Adapter to improve sequential interest modeling, context-aware expert routing, and multimodal alignment.
+    \item \textbf{Empirical Results:} Improved offline recommendation performance and delivered relative online KPI gains of 3.17\%--9.24\% in production A/B tests.
+\end{itemize}
+
+% 7. MatryoshkaKV
+\pubheading{\href{https://arxiv.org/abs/2410.14731}{MatryoshkaKV: Adaptive KV Compression via Trainable Orthogonal Projection}}{Oct 2024}
+\textit{ICLR 2025}\\
+\myname, Zihao Zeng, Zipeng Xiao, Siqi Kou, Tianqi Hou,
+Xiaofeng Gao, Hao Zhang, Zhijie Deng\\
+\href{https://arxiv.org/abs/2410.14731}{Paper}
+\begin{itemize}
+    \item \textbf{Background:} KV caches constrain LLM inference through memory capacity and transfer costs. Feature-dimension compression remains less explored than token-level merging and eviction.
+    \item \textbf{Methods:} Developed trainable orthogonal projections with a Matryoshka distillation objective to compress KV features into lower-dimensional spaces. Adaptive allocation across layers and heads supports different memory budgets and complements token-level compression.
+    \item \textbf{Empirical Results:} Preserved over 90\% of model performance at an average KV-cache compression rate of 60\% on models including LLaMA2-7B and Mistral-7B.
+\end{itemize}
+
+\section*{Experience}
+\hrule
+\vspace{6pt}
+
+\textbf{Shanghai Innovation Institute} \hfill Dec 2024 -- Present
+\begin{itemize}
+    \item \textbf{Supervisors:} Lixin Yang and Cewu Lu.
+    \item \textbf{Embodied AI:} Focus on post-training for robot policies, investigating action-oriented representations such as 3D flows.
+\end{itemize}
+
+\vspace{4pt}
+\textbf{Advanced Network Laboratory (ANL)} \hfill June 2024 -- Present
+\begin{itemize}
+    \item \textbf{Supervisor:} Xiaofeng Gao.
+    \item \textbf{LLMs for Recommendation:} Distill LLM knowledge into ID-based recommendation embeddings to address item cold-start problems.
+    \item \textbf{Urban Computing:} Investigate route midpoint prediction and parallel decoding to improve route generation efficiency.
+\end{itemize}
+
+\vspace{4pt}
+\textbf{Huawei Consumer Cloud Service, Interactive Media Business Unit}
+\hfill Sept 2024 -- Sept 2025
+\begin{itemize}
+    \item \textbf{Multi-Domain Recommendation:} Integrate cross-application behavior to enrich user representations and model transferable interests.
+    \item \textbf{Multimodal Recommendation:} Align ID-based user-item embeddings with multimodal representations for recommendation.
+\end{itemize}
+
+\vspace{4pt}
+\textbf{Qingyuan Research Institute} \hfill June 2023 -- Sept 2024
+\begin{itemize}
+    \item \textbf{Supervisor:} Zhijie Deng.
+    \item \textbf{Efficient Generative AI:} Investigate KV-cache compression for language and vision-language models to reduce inference memory requirements.
+    \item \textbf{Neural Operators:} Develop attention-based operator learning methods to improve the accuracy and efficiency of PDE modeling.
+\end{itemize}
+
+\end{document}
