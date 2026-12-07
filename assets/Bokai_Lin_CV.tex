@@ -1,6 +1,6 @@
 \documentclass[10pt,a4paper]{article}
 
-\usepackage[margin=1in]{geometry}
+\usepackage[vmargin=0.8in,hmargin=0.86in]{geometry}
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
 \usepackage{xcolor}
@@ -13,7 +13,7 @@
     colorlinks=true,
     urlcolor=linkblue,
     linkcolor=linkblue,
-    pdftitle={Bokai Lin -- Curriculum Vitae},
+    pdftitle={Bokai Lin - Curriculum Vitae},
     pdfauthor={Bokai Lin}
 }
 \urlstyle{same}
@@ -26,7 +26,7 @@
 \newcommand{\myname}{\underline{Bokai Lin}}
 \newcommand{\equalcontrib}{\textsuperscript{*}}
 \newcommand{\pubheading}[2]{%
-    \par\addvspace{8pt}\Needspace{7\baselineskip}%
+    \par\addvspace{8pt}\Needspace{15\baselineskip}%
     {\bfseries #1}\par
     \nopagebreak\hfill\textit{#2}\par\nopagebreak
 }
@@ -39,7 +39,7 @@
     Shanghai, China \quad
     \href{mailto:19821172068@sjtu.edu.cn}{19821172068@sjtu.edu.cn}
     \quad +86 198 2117 2068\\[2pt]
-    No.\ 800 Dongchuan Road, Shanghai
+    No.\ 800 Dongchuan Road, Shanghai \quad \href{https://the-kamisato-sii.github.io/}{https://the-kamisato-sii.github.io/}
 \end{center}
 
 \section*{Education}
@@ -67,7 +67,16 @@ B.S., School of Physics and Astronomy
 \vspace{6pt}
 {\footnotesize \equalcontrib\ Equal contribution.}
 
-% 1. 3DFlowWAM
+% 1. GAR
+\pubheading{Generative Action Reconstruction: Decoding Flow as Action from World Latents in One Step}{Dec 2026}
+\textit{Under Review}
+\begin{itemize}
+    \item \textbf{Background:} Egocentric videos capture how objects move during manipulation but rarely include the robot commands needed to train an action decoder.
+    \item \textbf{Methods:} Developed GAR, a shared decoder that reconstructs 3D point maps and scene flow from video features and learns one-step action generation from teleoperated demonstrations.
+    \item \textbf{Empirical Results:} In a LIBERO-Pro pilot, GAR achieved 65.25\% success with one-eighth of the action labels, matching a ten-step flow matching baseline trained on all labels (64.95\%). GAR decoded action chunks $2.76\times$ faster.
+\end{itemize}
+
+% 2. 3DFlowWAM
 % arXiv:2606.31493 belongs to ChronoFlow-Policy, not 3DFlowWAM.
 % Add the verified 3DFlowWAM URL here when available.
 \pubheading{3DFlowWAM: Bridging Video and Action through 3D Flow}{Aug 2026}
@@ -80,7 +89,7 @@ Chenyi Wang, Xinyu Zhan, Yong-Lu Li, Cewu Lu, Lixin Yang
     \item \textbf{Empirical Results:} Achieved average task success rates of 78.8\% on dual-Piper ALOHA and 82.2\% on dual-Franka manipulation, improving over the training-data-matched DreamZero baseline by 21.3 and 22.2 percentage points. Additional action-chunk prediction latency was 1.82\%--4.66\% under matched H100 inference settings.
 \end{itemize}
 
-% 2. ChronoFlow-Policy
+% 3. ChronoFlow-Policy
 \pubheading{\href{https://arxiv.org/abs/2606.31493}{ChronoFlow-Policy: Unifying Past-Current-Future Interaction Flow in Visuomotor Policy Learning}}{Mar 2026}
 \textit{ECCV 2026}\\
 \myname\equalcontrib, Yifu Xu\equalcontrib, Xinyu Zhan, Hongjie Fang,
@@ -93,7 +102,7 @@ Jialin Tian, Fu-Cheng Zhang, Yong-Lu Li, Cewu Lu, Lixin Yang\\
     \item \textbf{Empirical Results:} Evaluated on 14 simulated tasks and five real-world manipulation tasks, outperforming strong diffusion-policy baselines and improving robustness in long-horizon and non-Markovian scenarios.
 \end{itemize}
 
-% 3. OneWM
+% 4. OneWM
 \pubheading{\href{https://arxiv.org/abs/2610.21095}{Can World and Action Modeling Benefit Each Other under Unified Causal Training?}}{Oct 2026}
 \textit{arXiv preprint}\\
 Yue Su\equalcontrib, \myname\equalcontrib, Xinkai Wang\equalcontrib,
@@ -107,7 +116,7 @@ Yiming Li, Cewu Lu, Lixin Yang, Xihui Liu\\
     \item \textbf{Empirical Results:} Experiments on LIBERO, LIBERO-Plus, RoboCasa365, and real robots demonstrate improvements in policy performance, generalization, and multi-view world prediction. Real-world success across three tasks increased from 48.9\% to 66.7\% in the matched comparison.
 \end{itemize}
 
-% 4. LIDEA
+% 5. LIDEA
 \pubheading{\href{https://arxiv.org/abs/2604.10677}{LIDEA: Human-to-Robot Imitation Learning via Implicit Feature Distillation and Explicit Geometry Alignment}}{Mar 2026}
 \textit{IROS 2026}\\
 Yifu Xu\equalcontrib, \myname\equalcontrib, Xinyu Zhan, Hongjie Fang,
@@ -120,7 +129,7 @@ Yong-Lu Li, Cewu Lu, Lixin Yang\\
     \item \textbf{Empirical Results:} Replaced up to 80\% of robot demonstrations with human data and transferred previously unseen interaction patterns from human videos to improve out-of-distribution generalization.
 \end{itemize}
 
-% 5. Track4Action
+% 6. Track4Action
 \pubheading{\href{https://arxiv.org/abs/2608.03727}{Track4Action: Distilling World-Centric 3D Tracker into Vision-Language-Action Policies}}{Aug 2026}
 \textit{arXiv preprint}\\
 Chenyi Wang\equalcontrib, Xinkai Wang\equalcontrib, \myname,
@@ -133,7 +142,7 @@ Jialin Tian, Fucheng Zhang, Cewu Lu, Lixin Yang\\
     \item \textbf{Empirical Results:} Achieved 82.3\% zero-shot success on LIBERO-Plus, improving over the alignment-free variant by 7.6 percentage points. Reached 80.44\%/81.48\% on clean/randomized RoboTwin 2.0 and 67.5\% across four real-world bimanual tasks, a 25.0-point gain over the alignment-free variant.
 \end{itemize}
 
-% 6. STAR-CDR
+% 7. STAR-CDR
 % Author list follows the published version listed on the coauthor's faculty page.
 \pubheading{\href{https://doi.org/10.1145/3805712.3809545}{Cross-Domain Interest Representation Learning for Scenario- and Task-Aware Recommendation}}{Nov 2025}
 \textit{SIGIR 2026}\\
@@ -147,7 +156,7 @@ Zhinan Zhang, Xiaofeng Gao\\
     \item \textbf{Empirical Results:} Improved offline recommendation performance and delivered relative online KPI gains of 3.17\%--9.24\% in production A/B tests.
 \end{itemize}
 
-% 7. MatryoshkaKV
+% 8. MatryoshkaKV
 \pubheading{\href{https://arxiv.org/abs/2410.14731}{MatryoshkaKV: Adaptive KV Compression via Trainable Orthogonal Projection}}{Oct 2024}
 \textit{ICLR 2025}\\
 \myname, Zihao Zeng, Zipeng Xiao, Siqi Kou, Tianqi Hou,
@@ -163,10 +172,17 @@ Xiaofeng Gao, Hao Zhang, Zhijie Deng\\
 \hrule
 \vspace{6pt}
 
+\textbf{Noematrix} \hfill Sep 2026 -- Present
+\begin{itemize}
+    \item \textbf{Supervisors:} Lixin Yang and Cewu Lu.
+    \item \textbf{Embodied AI:} Investigate post-training strategies for embodied policies and action-centric representations, particularly 3D flows, for effective visuomotor control.
+\end{itemize}
+
+\vspace{4pt}
 \textbf{Shanghai Innovation Institute} \hfill Dec 2024 -- Present
 \begin{itemize}
     \item \textbf{Supervisors:} Lixin Yang and Cewu Lu.
-    \item \textbf{Embodied AI:} Focus on post-training for robot policies, investigating action-oriented representations such as 3D flows.
+    \item \textbf{Embodied AI:} Investigate 3D priors for visuomotor policies and world action models, including geometry-aware representations, motion supervision, and egocentric data processing.
 \end{itemize}
 
 \vspace{4pt}

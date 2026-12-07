@@ -2,7 +2,7 @@
 
 Live site: https://the-kamisato-sii.github.io/
 
-A responsive academic homepage with seven representative publications, eleven works in total, research interests, education, and four research/internship experiences.
+A responsive academic homepage with eight representative publications, twelve works in total, research interests, education, and four research/internship experiences.
 
 ## Edit
 

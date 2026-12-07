@@ -19,3 +19,4 @@ research/amfno.pdf	https://proceedings.neurips.cc/paper_files/paper/2024/file/d0
 sii-logo.png, sjtu-logo.png	Local ChronoFlow project institution logos
 amfno.png	NeurIPS 2024 AM-FNO paper, page 5 Figure 2, rendered directly at 240 dpi
 noematrix-logo.png	https://summerwxk.github.io/images/noematrix-logo.png
+gar.png	User-provided Generative Action Reconstruction manuscript, Figure 1

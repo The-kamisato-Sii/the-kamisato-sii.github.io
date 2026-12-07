@@ -6,14 +6,49 @@
   <meta name="robots" content="index, follow">
   <meta name="google-site-verification" content="t8oejLHpi8JRBeF92Ej--AGgryDP45_zrS4SZOF2JUM" />
   <meta name="theme-color" content="#10394b">
-  <meta name="description" content="Bokai Lin — PhD student at Shanghai Innovation Institute and Shanghai Jiao Tong University. Research in post-training, action-oriented 3D representations, and world action models.">
-  <title>Bokai Lin — Embodied AI & World Action Models</title>
+  <meta name="description" content="Bokai Lin is a PhD student at Shanghai Innovation Institute and Shanghai Jiao Tong University. Find his CV and research on robot learning, world models and 3D flow.">
+  <title>Bokai Lin | Robotics Research &amp; CV | SII &amp; SJTU</title>
   <link rel="canonical" href="https://the-kamisato-sii.github.io/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Bokai Lin — Embodied AI & World Action Models">
+  <meta property="og:title" content="Bokai Lin | Robotics Research &amp; CV | SII &amp; SJTU">
   <meta property="og:description" content="PhD student at SII and SJTU. Research in post-training, action-oriented 3D representations, and world action models.">
   <meta property="og:url" content="https://the-kamisato-sii.github.io/">
   <meta property="og:image" content="https://the-kamisato-sii.github.io/assets/portrait.jpg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "url": "https://the-kamisato-sii.github.io/",
+    "mainEntity": {
+      "@type": "Person",
+      "@id": "https://the-kamisato-sii.github.io/#bokai-lin",
+      "name": "Bokai Lin",
+      "url": "https://the-kamisato-sii.github.io/",
+      "image": "https://the-kamisato-sii.github.io/assets/portrait.jpg",
+      "jobTitle": "PhD Student",
+      "affiliation": [
+        {
+          "@type": "EducationalOrganization",
+          "name": "Shanghai Innovation Institute"
+        },
+        {
+          "@type": "EducationalOrganization",
+          "name": "Shanghai Jiao Tong University"
+        }
+      ],
+      "sameAs": [
+        "https://scholar.google.com/citations?user=v8ry-nwAAAAJ",
+        "https://github.com/The-kamisato-Sii"
+      ],
+      "subjectOf": {
+        "@type": "DigitalDocument",
+        "name": "Bokai Lin — Curriculum Vitae",
+        "url": "https://the-kamisato-sii.github.io/assets/Bokai_Lin_CV.pdf",
+        "encodingFormat": "application/pdf"
+      }
+    }
+  }
+  </script>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/newsreader.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/plex-sans.woff2" as="font" type="font/woff2" crossorigin>
@@ -63,7 +98,7 @@
       <div class="about-panels">
         <div class="about-panel">
           <h3>Research interests</h3>
-          <div class="interest"><h4>World Models & Multimodal Generation</h4><p>Unified architectures · Action-oriented 3D representations</p><div class="chips"><a href="#paper-onewm">OneWM</a><a href="#paper-3dflowwam">3DFlowWAM</a><a href="#paper-track4action">Track4Action</a></div></div>
+          <div class="interest"><h4>World Models & Multimodal Generation</h4><p>Unified architectures · Action-oriented 3D representations</p><div class="chips"><a href="#paper-gar">GAR</a><a href="#paper-onewm">OneWM</a><a href="#paper-3dflowwam">3DFlowWAM</a><a href="#paper-track4action">Track4Action</a></div></div>
           <div class="interest"><h4>Embodied AI & Visuomotor Policy Learning</h4><p>Interaction modeling · Human-to-robot transfer</p><div class="chips"><a href="#paper-chronoflow">ChronoFlow</a><a href="#paper-lidea">LIDEA</a></div></div>
           <div class="interest"><h4>Efficient & Transferable Representations</h4><div class="chips"><a href="#paper-matryoshka">MatryoshkaKV</a><a href="#paper-star">STAR-CDR</a></div></div>
         </div>
@@ -80,8 +115,19 @@
     <section class="section publications" id="publications" aria-labelledby="publications-title">
       <div class="section-heading"><span class="section-number">02</span><h2 id="publications-title">Publications</h2><span class="heading-line"></span></div>
       <div class="section-body">
-      <div class="publication-toolbar"><div class="filters" role="group" aria-label="Filter publications"><button type="button" data-filter="representative" aria-pressed="true">Representative <span>7</span></button><button type="button" data-filter="all" aria-pressed="false">All <span>11</span></button></div><p><sup>*</sup> Equal contribution</p></div>
-      <p class="sr-only" id="filter-status" aria-live="polite">Showing 7 representative publications.</p>
+      <div class="publication-toolbar"><div class="filters" role="group" aria-label="Filter publications"><button type="button" data-filter="representative" aria-pressed="true">Representative <span>8</span></button><button type="button" data-filter="all" aria-pressed="false">All <span>12</span></button></div><p><sup>*</sup> Equal contribution</p></div>
+      <p class="sr-only" id="filter-status" aria-live="polite">Showing 8 representative publications.</p>
+
+      <article class="paper" data-representative="true" id="paper-gar" data-category="embodied">
+        <button class="paper-image" type="button" data-preview="assets/gar.png" aria-label="Enlarge the GAR architecture diagram"><img src="assets/gar.png" alt="GAR trains a shared decoder on 3D scene flow from egocentric video and robot actions from demonstrations." width="1559" height="592" loading="lazy"><span>GAR <span aria-hidden="true">↗</span></span></button>
+        <div class="paper-content">
+          <div class="paper-meta"><span class="venue review">Under Review</span><span class="paper-year">2026</span></div>
+          <h3>Generative Action Reconstruction: Decoding Flow as Action from World Latents in One Step</h3>
+          <p class="paper-summary">GAR learns from first-person videos without robot action labels. A single decoder learns to reconstruct 3D motion from these videos and predict robot commands from demonstrations.</p>
+          <p class="paper-result">LIBERO-Pro pilot · 65.25% success with ⅛ of the action labels · 2.76× faster decoding</p>
+          <details><summary>Research details</summary><p>We use 3D scene flow as a proxy for action. In a pilot study, the one-step decoder reached 65.25% success, compared with 64.95% for a ten-step flow matching baseline trained with all action labels. Median decoding time per action chunk fell from 716.36 ms to 259.65 ms.</p></details>
+        </div>
+      </article>
 
       <article class="paper" data-representative="true" id="paper-3dflowwam" data-category="embodied">
         <button class="paper-image" type="button" data-preview="assets/3dflowwam.png" aria-label="Enlarge 3DFlowWAM overview"><img src="assets/3dflowwam.png" alt="3DFlowWAM overview showing video, 3D flow, and robot actions" width="600" height="370" loading="lazy"><span>3DFlowWAM <span aria-hidden="true">↗</span></span></button>
@@ -151,7 +197,7 @@
     </section>
   </main>
 
-  <footer class="site-footer"><div class="container footer-inner"><div><a class="footer-name" href="#top">Bokai Lin<span>.</span></a><p>Post-training · World Action Models · 3D Flow</p><a class="footer-email" href="mailto:19821172068@sjtu.edu.cn">19821172068@sjtu.edu.cn</a></div><div class="footer-meta"><a href="#top">Back to top ↑</a><p>Last updated: November 2026</p><p>Design inspired by <a href="https://summerwxk.github.io/" target="_blank" rel="noopener">Xinkai Wang</a>.</p></div></div></footer>
+  <footer class="site-footer"><div class="container footer-inner"><div><a class="footer-name" href="#top">Bokai Lin<span>.</span></a><p>Post-training · World Action Models · 3D Flow</p><a class="footer-email" href="mailto:19821172068@sjtu.edu.cn">19821172068@sjtu.edu.cn</a></div><div class="footer-meta"><p><a href="assets/Bokai_Lin_CV.pdf" target="_blank" rel="noopener">Bokai Lin’s CV (PDF)</a></p><a href="#top">Back to top ↑</a><p>Last updated: December 2026</p><p>Design inspired by <a href="https://summerwxk.github.io/" target="_blank" rel="noopener">Xinkai Wang</a>.</p></div></div></footer>
   <dialog class="image-dialog" aria-labelledby="preview-caption"><button type="button" class="dialog-close" aria-label="Close image preview">Close ×</button><img src="assets/3dflowwam.png" alt="" id="preview-image"><p id="preview-caption"></p></dialog>
 </body>
 </html>
